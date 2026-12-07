@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Razer Street — Declare Your Style | Luxury Men's & Family Salon, Shivpuri</title>
+  <meta
+    name="description"
+    content="Razer Street (Declare Your Style) — Rated 4.8★ across 219 reviews in Kamla Ganj, Theme Road, Shivpuri. Precision haircuts, fades, beard craft, hair color, wash & pedicure."
+  />
+  <meta name="theme-color" content="#0b0a09" />
+
+  <!-- Google Fonts: Luxury Serif + Modern Sans + Devanagari support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Devanagari:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+  </div>
+
+  <!-- Custom Pointer Aura (Desktop fine-pointer only) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Luxury Intro Curtain Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__crest" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="54" stroke="url(#goldGradPre)" stroke-width="1.5" stroke-dasharray="340" class="crest-ring" />
+        <circle cx="60" cy="60" r="46" stroke="rgba(212,175,55,0.28)" stroke-width="0.75" />
+        <!-- Stylized Scissors + RS Geometry -->
+        <path d="M40 36L80 84M80 36L40 84" stroke="url(#goldGradPre)" stroke-width="2.2" stroke-linecap="round" class="crest-blades" />
+        <circle cx="38" cy="86" r="6.5" stroke="url(#goldGradPre)" stroke-width="2" />
+        <circle cx="82" cy="86" r="6.5" stroke="url(#goldGradPre)" stroke-width="2" />
+        <text x="60" y="64" text-anchor="middle" fill="#f4efe6" font-family="Cormorant Garamond, serif" font-size="18" font-weight="700" letter-spacing="3">RS</text>
+        <defs>
+          <linearGradient id="goldGradPre" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#f2d98d" />
+            <stop offset="0.5" stop-color="#d4af37" />
+            <stop offset="1" stop-color="#9e7b1b" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <p class="preloader__title">RAZER STREET</p>
+      <p class="preloader__subtitle">DECLARE YOUR STYLE</p>
+      <div class="preloader__line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Razer Street Home">
+        <span class="brand__emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect x="1" y="1" width="38" height="38" rx="8" stroke="url(#goldLogo)" stroke-width="1.2" />
+            <path d="M12 11L28 29M28 11L12 29" stroke="url(#goldLogo)" stroke-width="1.4" stroke-linecap="round" />
+            <text x="20" y="23.5" text-anchor="middle" fill="#f4efe6" font-family="Cormorant Garamond, serif" font-size="11" font-weight="700" letter-spacing="1.5">RS</text>
+            <defs>
+              <linearGradient id="goldLogo" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f2d98d" />
+                <stop offset="1" stop-color="#b88921" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Razer Street</span>
+          <span class="brand__tag">Declare Your Style</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#experience" class="nav__link">Experience</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#style-finder" class="nav__link">Style Finder</a>
+        <a href="#reviews" class="nav__link">Reviews</a>
+        <a href="#visit" class="nav__link">Visit &amp; Hours</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+917400497400" class="btn btn--ghost btn--sm header__phone" aria-label="Call 074004 97400">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>074004 97400</span>
+        </a>
+        <button type="button" class="btn btn--gold btn--sm magnetic" data-open-booking>
+          Book Chair
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <aside class="mobile-drawer__panel" aria-label="Mobile Navigation">
+      <div class="mobile-drawer__head">
+        <span class="brand__name">Razer Street</span>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-drawer__links">
+        <a href="#experience" data-close-drawer>Experience</a>
+        <a href="#services" data-close-drawer>Services</a>
+        <a href="#style-finder" data-close-drawer>Style Finder</a>
+        <a href="#reviews" data-close-drawer>Reviews (4.8★)</a>
+        <a href="#visit" data-close-drawer>Visit &amp; Hours</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <button type="button" class="btn btn--gold btn--full" data-open-booking data-close-drawer>
+          Reserve Your Chair
+        </button>
+        <a href="tel:+917400497400" class="btn btn--outline btn--full">Call 074004 97400</a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas class="hero__canvas" id="heroParticles" aria-hidden="true"></canvas>
+      <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badges" data-reveal="up">
+            <span class="status-pill" id="liveStatusPill">
+              <span class="status-pill__dot"></span>
+              <span id="liveStatusText">Checking Shivpuri hours…</span>
+            </span>
+            <span class="rating-pill">
+              <span class="stars-inline" aria-hidden="true">★★★★★</span>
+              <strong>4.8</strong>
+              <span>(219 Reviews)</span>
+            </span>
+          </div>
+
+          <p class="hero__eyebrow" data-reveal="up" data-delay="80">
+            Theme Road, Kamla Ganj · Shivpuri, MP · <span lang="hi">रेजर स्ट्रीट</span>
+          </p>
+
+          <h1 class="hero__title" data-reveal="up" data-delay="140">
+            <span class="line-mask"><span>Declare</span></span>
+            <span class="line-mask"><span class="text-gold-gradient">Your Style.</span></span>
+          </h1>
+
+          <p class="hero__lead" data-reveal="up" data-delay="220">
+            Walk in feeling ordinary—leave with precision fades, crisp beard lines, and signature styling crafted in Shivpuri's premier men's &amp; family grooming lounge, without stretching your budget.
+          </p>
+
+          <div class="hero__cta" data-reveal="up" data-delay="300">
+            <button type="button" class="btn btn--gold btn--lg magnetic" data-open-booking>
+              <span>Book an Appointment</span>
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <a href="#services" class="btn btn--outline btn--lg">Explore Services</a>
+            <a
+              href="https://maps.app.goo.gl/VUcpKRNraEDAGCae6"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost btn--lg"
+            >
+              Directions
+            </a>
+          </div>
+
+          <div class="hero__trust" data-reveal="up" data-delay="380">
+            <div class="trust-item">
+              <span class="trust-item__val">4.8<small>/5</small></span>
+              <span class="trust-item__lbl">Google Rating</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-item__val">191+</span>
+              <span class="trust-item__lbl">5-Star Reviews</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-item__val">LGBTQ+</span>
+              <span class="trust-item__lbl">Friendly &amp; Accessible</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Tilt Interactive Salon Signature Card -->
+        <div class="hero__visual" data-reveal="scale" data-delay="200">
+          <div class="tilt-stage" id="heroTiltCard">
+            <div class="salon-card">
+              <div class="salon-card__sheen" aria-hidden="true"></div>
+              <div class="salon-card__top">
+                <span class="salon-card__chip">EST. SHIVPURI · CMJ5+9R</span>
+                <span class="salon-card__badge">★ 4.8</span>
+              </div>
+
+              <div class="salon-card__crest" aria-hidden="true">
+                <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Stylized Arch Mirror & Barber Silhouette -->
+                  <rect x="65" y="10" width="90" height="128" rx="45" fill="rgba(212,175,55,0.06)" stroke="url(#mirrorGold)" stroke-width="1.5" />
+                  <rect x="73" y="18" width="74" height="112" rx="37" stroke="rgba(242,217,141,0.22)" stroke-width="0.8" stroke-dasharray="4 4" />
+                  <!-- Crossed Scissors -->
+                  <path d="M88 46L132 102M132 46L88 102" stroke="url(#mirrorGold)" stroke-width="2.5" stroke-linecap="round" />
+                  <circle cx="85" cy="105" r="7" stroke="url(#mirrorGold)" stroke-width="2" />
+                  <circle cx="135" cy="105" r="7" stroke="url(#mirrorGold)" stroke-width="2" />
+                  <!-- Crown / Star -->
+                  <path d="M110 26L113 33L120 33L114.5 37.5L116.5 44L110 40L103.5 44L105.5 37.5L100 33L107 33L110 26Z" fill="url(#mirrorGold)" />
+                  <defs>
+                    <linearGradient id="mirrorGold" x1="65" y1="10" x2="155" y2="138" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#f7e3a1" />
+                      <stop offset="0.5" stop-color="#d4af37" />
+                      <stop offset="1" stop-color="#8c6816" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+
+              <div class="salon-card__footer">
+                <div>
+                  <p class="salon-card__brand">RAZER STREET</p>
+                  <p class="salon-card__slogan">DECLARE YOUR STYLE</p>
+                </div>
+                <div class="salon-card__meta">
+                  <span>Theme Road</span>
+                  <span>Kamla Ganj</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Mini Callout Cards -->
+            <div class="float-badge float-badge--top">
+              <span class="float-badge__icon">✂</span>
+              <div>
+                <strong>Crisp Precision</strong>
+                <small>Low Fades &amp; Line-Ups</small>
+              </div>
+            </div>
+            <div class="float-badge float-badge--bottom">
+              <span class="float-badge__icon">✦</span>
+              <div>
+                <strong>Warm Hospitality</strong>
+                <small>Experienced Stylists</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Marquee Strip -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>PRECISION HAIRCUTS</span>
+          <span>✦</span>
+          <span>LOW FADES &amp; TAPERS</span>
+          <span>✦</span>
+          <span>BEARD SCULPTING</span>
+          <span>✦</span>
+          <span>SHAMPOO &amp; CONDITIONING</span>
+          <span>✦</span>
+          <span>HAIR COLORING</span>
+          <span>✦</span>
+          <span>WASH &amp; PEDICURE LOUNGE</span>
+          <span>✦</span>
+          <span>FAMILY SALON</span>
+          <span>✦</span>
+          <span>LGBTQ+ FRIENDLY</span>
+          <span>✦</span>
+          <!-- Duplicate for seamless loop -->
+          <span>PRECISION HAIRCUTS</span>
+          <span>✦</span>
+          <span>LOW FADES &amp; TAPERS</span>
+          <span>✦</span>
+          <span>BEARD SCULPTING</span>
+          <span>✦</span>
+          <span>SHAMPOO &amp; CONDITIONING</span>
+          <span>✦</span>
+          <span>HAIR COLORING</span>
+          <span>✦</span>
+          <span>WASH &amp; PEDICURE LOUNGE</span>
+          <span>✦</span>
+          <span>FAMILY SALON</span>
+          <span>✦</span>
+          <span>LGBTQ+ FRIENDLY</span>
+          <span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Interior Experience -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-head" data-reveal="up">
+          <span class="eyebrow">The Razer Street Craft</span>
+          <h2 class="section-title">Where Ambience Meets <span class="text-gold-gradient">Unrushed Precision</span></h2>
+          <p class="section-desc">
+            Tired of your usual look? Our family salon on Theme Road specializes in transforming your hair and beauty experience with attentive care, honest pricing, and a space built for comfort.
+          </p>
+        </div>
+
+        <div class="experience__grid">
+          <article class="exp-card exp-card--story" data-reveal="up" data-delay="80">
+            <div class="exp-card__tag">From the Owner</div>
+            <h3>"Imagine walking in feeling ordinary and leaving with style that truly declares who you are."</h3>
+            <p>
+              Whether you're coming in for a sharp low fade, a fresh new color, or a relaxing groom before a big occasion, we take pride in taking our time—listening carefully to your hair texture and preference so every line is crisp.
+            </p>
+            <ul class="amenity-list">
+              <li>
+                <span class="amenity-dot"></span>
+                <span><strong>LGBTQ+ Friendly Space</strong> — welcoming atmosphere for everyone</span>
+              </li>
+              <li>
+                <span class="amenity-dot"></span>
+                <span><strong>Wheelchair-Accessible Toilet</strong> — thoughtful comfort &amp; access</span>
+              </li>
+              <li>
+                <span class="amenity-dot"></span>
+                <span><strong>Dedicated Wash &amp; Pedicure Zone</strong> — unwind while getting pampered</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Interactive Studio Zones Tabs -->
+          <div class="studio-showcase" data-reveal="up" data-delay="160">
+            <div class="studio-tabs" role="tablist" aria-label="Salon Spaces">
+              <button type="button" class="studio-tab is-active" role="tab" aria-selected="true" data-zone="floor">
+                01. Main Styling Floor
+              </button>
+              <button type="button" class="studio-tab" role="tab" aria-selected="false" data-zone="wash">
+                02. Wash &amp; Pedicure
+              </button>
+              <button type="button" class="studio-tab" role="tab" aria-selected="false" data-zone="lounge">
+                03. Reception Lounge
+              </button>
+            </div>
+
+            <div class="studio-stage" id="studioStage">
+              <div class="studio-visual" id="studioVisual">
+                <!-- Dynamically enhanced SVG architectural illustration per zone -->
+              </div>
+              <div class="studio-caption">
+                <span class="studio-caption__label" id="studioZoneTag">Main Styling Floor</span>
+                <h3 id="studioZoneTitle">Backlit Mirrors &amp; Signature Leather Chairs</h3>
+                <p id="studioZoneDesc">
+                  A full row of plush brown leather styling chairs facing tall, rounded backlit mirrors, vintage wall sconces, chandelier lighting, and curated grooming displays.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Menu Section -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head section-head--row" data-reveal="up">
+          <div>
+            <span class="eyebrow">Services &amp; Craft</span>
+            <h2 class="section-title">Tailored Grooming, <span class="text-gold-gradient">Zero Rush</span></h2>
+          </div>
+          <p class="section-desc">
+            Transparent, budget-friendly care backed by skilled stylists. Select a category below or book any service directly.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Service Categories" data-reveal="up" data-delay="80">
+          <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Services</button>
+          <button type="button" class="filter-pill" data-filter="hair" role="tab" aria-selected="false">Haircuts &amp; Fades</button>
+          <button type="button" class="filter-pill" data-filter="beard" role="tab" aria-selected="false">Beard &amp; Shave</button>
+          <button type="button" class="filter-pill" data-filter="color" role="tab" aria-selected="false">Color &amp; Conditioning</button>
+          <button type="button" class="filter-pill" data-filter="spa" role="tab" aria-selected="false">Pedicure &amp; Grooming</button>
+        </div>
+
+        <div class="services__grid" id="servicesGrid">
+          <article class="service-card" data-category="hair" data-reveal="up">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">✂</span>
+              <span class="service-card__duration">35–45 min</span>
+            </div>
+            <h3>Precision Low Fade &amp; Taper</h3>
+            <p>Seamless skin or low-fade transitions tailored to your head shape and hair texture, finished with crisp razor detailing.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Most Requested</span>
+              <button type="button" class="service-card__cta" data-book-service="Precision Low Fade & Taper">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="hair" data-reveal="up" data-delay="60">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">◈</span>
+              <span class="service-card__duration">30–40 min</span>
+            </div>
+            <h3>Signature Haircut &amp; Styling</h3>
+            <p>Thoughtful scissor-over-comb work, texture balancing, and blow-dry finish so your cut holds its shape days after leaving.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Men &amp; Family</span>
+              <button type="button" class="service-card__cta" data-book-service="Signature Haircut & Styling">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="beard" data-reveal="up" data-delay="120">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">✦</span>
+              <span class="service-card__duration">25–30 min</span>
+            </div>
+            <h3>Beard Sculpting &amp; Crisp Line-Up</h3>
+            <p>Clean cheek and neckline symmetry, proportional fade blending into sideburns, and soothing after-care hydration.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Detail Craft</span>
+              <button type="button" class="service-card__cta" data-book-service="Beard Sculpting & Crisp Line-Up">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="beard" data-reveal="up">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">❖</span>
+              <span class="service-card__duration">25 min</span>
+            </div>
+            <h3>Relaxing Luxury Shave</h3>
+            <p>Comfort-first close shave designed for sensitive skin, pairing calm technique with warm prep and cooling finish.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Relaxing Groom</span>
+              <button type="button" class="service-card__cta" data-book-service="Relaxing Luxury Shave">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="color" data-reveal="up" data-delay="60">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">◐</span>
+              <span class="service-card__duration">45–60 min</span>
+            </div>
+            <h3>Hair Coloring &amp; Tone Refresh</h3>
+            <p>Natural grey coverage or stylish new shade transformations applied evenly with color-safe care.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Custom Shade</span>
+              <button type="button" class="service-card__cta" data-book-service="Hair Coloring & Tone Refresh">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="color" data-reveal="up" data-delay="120">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">💧</span>
+              <span class="service-card__duration">20–30 min</span>
+            </div>
+            <h3>Shampoo &amp; Deep Conditioning</h3>
+            <p>Dedicated basin wash using revitalizing cleansers and nourishment for coarse, dry, or textured hair.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Wash Station</span>
+              <button type="button" class="service-card__cta" data-book-service="Shampoo & Deep Conditioning">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="spa" data-reveal="up">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">✧</span>
+              <span class="service-card__duration">40–50 min</span>
+            </div>
+            <h3>Pedicure &amp; Foot Relaxation</h3>
+            <p>Elevated pedicure chair session with soaking basin, exfoliation, nail care, and restorative foot comfort.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Pamper Lounge</span>
+              <button type="button" class="service-card__cta" data-book-service="Pedicure & Foot Relaxation">Book Chair &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="spa" data-reveal="up" data-delay="60">
+            <div class="service-card__top">
+              <span class="service-card__icon" aria-hidden="true">♛</span>
+              <span class="service-card__duration">75–90 min</span>
+            </div>
+            <h3>Complete Style Transformation</h3>
+            <p>Full haircut, beard sculpt, relaxing wash &amp; conditioning, and signature styling—ideal before events and celebrations.</p>
+            <div class="service-card__bottom">
+              <span class="service-card__note">Full Package</span>
+              <button type="button" class="service-card__cta" data-book-service="Complete Style Transformation">Book Chair &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Style Finder -->
+    <section class="section style-finder" id="style-finder">
+      <div class="container">
+        <div class="finder-box" data-reveal="up">
+          <div class="finder-box__left">
+            <span class="eyebrow">Interactive Consultation</span>
+            <h2 class="section-title">Find Your <span class="text-gold-gradient">Signature Cut</span></h2>
+            <p class="section-desc">
+              Not sure what to ask for in the chair? Pick your hair texture and vibe to get a personalized Razer Street recommendation.
+            </p>
+
+            <div class="finder-step">
+              <span class="finder-step__label">1. Your Hair Texture</span>
+              <div class="choice-group" data-finder-group="texture">
+                <button type="button" class="choice-btn is-selected" data-value="straight">Straight / Fine</button>
+                <button type="button" class="choice-btn" data-value="wavy">Wavy / Medium</button>
+                <button type="button" class="choice-btn" data-value="coarse">Thick / Coarse</button>
+                <button type="button" class="choice-btn" data-value="curly">Curly / Textured</button>
+              </div>
+            </div>
+
+            <div class="finder-step">
+              <span class="finder-step__label">2. Desired Vibe</span>
+              <div class="choice-group" data-finder-group="vibe">
+                <button type="button" class="choice-btn is-selected" data-value="sharp">Crisp &amp; Sharp</button>
+                <button type="button" class="choice-btn" data-value="classic">Classic Executive</button>
+                <button type="button" class="choice-btn" data-value="easy">Low Maintenance</button>
+                <button type="button" class="choice-btn" data-value="refresh">Total Refresh</button>
+              </div>
+            </div>
+
+            <div class="finder-step">
+              <span class="finder-step__label">3. Add Beard or Care?</span>
+              <div class="choice-group" data-finder-group="addon">
+                <button type="button" class="choice-btn is-selected" data-value="beard">Sharp Beard Line-Up</button>
+                <button type="button" class="choice-btn" data-value="wash">Shampoo &amp; Conditioning</button>
+                <button type="button" class="choice-btn" data-value="pedicure">Pedicure &amp; Relax</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="finder-box__right">
+            <div class="recommendation-card" id="recommendationCard">
+              <span class="recommendation-card__badge">Recommended Formula</span>
+              <h3 id="recTitle">Precision Low Fade + Crisp Line-Up</h3>
+              <p id="recSummary">
+                Clean tapered sides that highlight sharp contours on top, paired with defined beard edges for an unmistakable, camera-ready finish.
+              </p>
+              <div class="recommendation-card__meta">
+                <div>
+                  <small>Estimated Time</small>
+                  <strong id="recTime">50 mins</strong>
+                </div>
+                <div>
+                  <small>Ask Your Stylist For</small>
+                  <strong id="recPrompt">"Low fade, clean lines"</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn--gold btn--full magnetic" id="recBookBtn">
+                Book This Recommended Look
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & Social Proof Section -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head" data-reveal="up">
+          <span class="eyebrow">Verified Google Maps Reputation</span>
+          <h2 class="section-title">Loved Across <span class="text-gold-gradient">Shivpuri</span></h2>
+        </div>
+
+        <div class="reviews__overview" data-reveal="up" data-delay="80">
+          <!-- Animated Score Card -->
+          <div class="score-card">
+            <div class="score-card__number">
+              <span class="counter" data-target="4.8" data-decimals="1">0.0</span>
+              <small>/ 5.0</small>
+            </div>
+            <div class="score-card__stars" aria-label="4.8 out of 5 stars">★★★★★</div>
+            <p class="score-card__count">
+              Based on <strong class="counter" data-target="219" data-decimals="0">0</strong> Google Reviews
+            </p>
+            <div class="score-bars" id="scoreBars">
+              <div class="score-bar" data-pct="87.2">
+                <span>5 ★</span>
+                <div class="score-bar__track"><div class="score-bar__fill"></div></div>
+                <span>191</span>
+              </div>
+              <div class="score-bar" data-pct="7.8">
+                <span>4 ★</span>
+                <div class="score-bar__track"><div class="score-bar__fill"></div></div>
+                <span>17</span>
+              </div>
+              <div class="score-bar" data-pct="2.3">
+                <span>3 ★</span>
+                <div class="score-bar__track"><div class="score-bar__fill"></div></div>
+                <span>5</span>
+              </div>
+              <div class="score-bar" data-pct="0">
+                <span>2 ★</span>
+                <div class="score-bar__track"><div class="score-bar__fill"></div></div>
+                <span>0</span>
+              </div>
+              <div class="score-bar" data-pct="2.7">
+                <span>1 ★</span>
+                <div class="score-bar__track"><div class="score-bar__fill"></div></div>
+                <span>6</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Topic Filter Pills & Featured Snippets -->
+          <div class="topics-panel">
+            <h3>What Guests Mention Most</h3>
+            <div class="topic-pills" id="topicPills">
+              <button type="button" class="topic-pill is-active" data-topic="all">All Highlights</button>
+              <button type="button" class="topic-pill" data-topic="ambience">ambience <span>8</span></button>
+              <button type="button" class="topic-pill" data-topic="staff">experienced staff <span>6</span></button>
+              <button type="button" class="topic-pill" data-topic="polite">polite staff <span>6</span></button>
+              <button type="button" class="topic-pill" data-topic="precision">clean haircut <span>2</span></button>
+              <button type="button" class="topic-pill" data-topic="hospitality">hospitality <span>2</span></button>
+            </div>
+
+            <div class="snippet-quotes">
+              <blockquote>"Excellent service and staff behaviour is so decent."</blockquote>
+              <blockquote>"Awesome haircut. Should visit if you want to experience top-tier quality."</blockquote>
+              <blockquote>"Best in town with good ambience and experienced employees!"</blockquote>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real Review Cards -->
+        <div class="reviews__grid" id="reviewsGrid">
+          <article class="review-card" data-topics="staff polite precision" data-reveal="up">
+            <div class="review-card__head">
+              <div class="avatar">AS</div>
+              <div>
+                <h4>Ayush Sharma</h4>
+                <small>Local Guide · 138 reviews · 5 ★</small>
+              </div>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+            <p class="review-card__body">
+              "Very good service. Tried haircut and beard. Arif did my haircut and was very patient and did what I asked."
+            </p>
+            <div class="review-card__tags">
+              <span>Haircut</span><span>Beard</span><span>Stylist: Arif</span>
+            </div>
+          </article>
+
+          <article class="review-card" data-topics="precision staff hospitality" data-reveal="up" data-delay="80">
+            <div class="review-card__head">
+              <div class="avatar">AM</div>
+              <div>
+                <h4>Amber</h4>
+                <small>Verified Reviewer · 5 ★</small>
+              </div>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+            <p class="review-card__body">
+              "If you're looking for precision, Razer Street is the place to go. I'm usually picky about my hairs, but they absolutely nailed it. The lines are crisp and the service is on point. Definitely my go-to spot from now on."
+            </p>
+            <div class="review-card__tags">
+              <span>Crisp Lines</span><span>Zero Rush</span>
+            </div>
+          </article>
+
+          <article class="review-card" data-topics="ambience polite staff precision" data-reveal="up" data-delay="160">
+            <div class="review-card__head">
+              <div class="avatar">JS</div>
+              <div>
+                <h4>Jainam Shah</h4>
+                <small>4 reviews · 5 ★</small>
+              </div>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+            <p class="review-card__body">
+              "It was such a great experience here... the staff is cooperative and also understood their assignment very well. Low fade came out great even on rough texture."
+            </p>
+            <div class="review-card__tags">
+              <span>Low Fade</span><span>Good Ambience</span><span>Friendly Staff</span>
+            </div>
+          </article>
+
+          <article class="review-card" data-topics="ambience hospitality precision" data-reveal="up" data-delay="240">
+            <div class="review-card__head">
+              <div class="avatar">AB</div>
+              <div>
+                <h4>Amber (Local Guide)</h4>
+                <small>Local Guide · 19 reviews · 5 ★</small>
+              </div>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+            <p class="review-card__body">
+              "Nice experience, best in town—can visit for fresh hair cuts, shampoo &amp; conditioning, shaving, and hairstyling."
+            </p>
+            <div class="review-card__tags">
+              <span>Shampoo &amp; Conditioning</span><span>Hairstyling</span><span>Shaving</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews__cta" data-reveal="up">
+          <a
+            href="https://maps.app.goo.gl/VUcpKRNraEDAGCae6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline"
+          >
+            Read All 219 Reviews on Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit, Hours & Map Section -->
+    <section class="section visit" id="visit">
+      <div class="container">
+        <div class="visit__grid">
+          <div class="visit__info" data-reveal="up">
+            <span class="eyebrow">Visit Us in Shivpuri</span>
+            <h2 class="section-title">Theme Road, <span class="text-gold-gradient">Kamla Ganj</span></h2>
+            <p class="section-desc">
+              Easy to reach on Theme Road in Kamla Ganj, Shivpuri. Walk in during open hours or call ahead to reserve your preferred chair.
+            </p>
+
+            <div class="info-cards">
+              <div class="info-tile">
+                <span class="info-tile__label">Address</span>
+                <p>Theme Road, Kamla Ganj, Shivpuri, Madhya Pradesh 473638</p>
+                <div class="info-tile__actions">
+                  <button type="button" class="text-btn" id="copyAddressBtn">Copy Address</button>
+                  <button type="button" class="text-btn" id="copyPlusCodeBtn">Copy Plus Code (CMJ5+9R)</button>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-tile__label">Direct Phone</span>
+                <p><a href="tel:+917400497400" class="phone-link">074004 97400</a></p>
+                <div class="info-tile__actions">
+                  <a href="tel:+917400497400" class="text-btn">Tap to Call</a>
+                  <button type="button" class="text-btn" data-open-booking>Request Slot Online</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hours Table -->
+            <div class="hours-card">
+              <div class="hours-card__head">
+                <h3>Opening Hours</h3>
+                <span class="hours-card__tz">IST (Shivpuri)</span>
+              </div>
+              <ul class="hours-list" id="hoursList">
+                <li data-day="1"><span>Monday</span><span>8:30 AM – 9:00 PM</span></li>
+                <li data-day="2"><span>Tuesday</span><span>10:00 AM – 7:00 PM</span></li>
+                <li data-day="3"><span>Wednesday</span><span>8:30 AM – 9:00 PM</span></li>
+                <li data-day="4"><span>Thursday</span><span>8:30 AM – 9:00 PM</span></li>
+                <li data-day="5"><span>Friday</span><span>8:30 AM – 9:00 PM</span></li>
+                <li data-day="6"><span>Saturday</span><span>8:30 AM – 9:00 PM</span></li>
+                <li data-day="0"><span>Sunday</span><span>8:30 AM – 9:00 PM</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Embedded Map + Coordinates Card -->
+          <div class="visit__map" data-reveal="up" data-delay="120">
+            <div class="map-frame">
+              <iframe
+                title="Razer Street Location on Google Maps"
+                src="https://maps.google.com/maps?q=25.4309575,77.6595066&z=17&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="map-overlay-bar">
+              <div>
+                <strong>Razer Street (Declare Your Style)</strong>
+                <small>25.4310° N, 77.6595° E · CMJ5+9R Shivpuri</small>
+              </div>
+              <a
+                href="https://maps.app.goo.gl/VUcpKRNraEDAGCae6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--gold btn--sm"
+              >
+                Open Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Razer Street</span>
+        <span class="brand__tag">Declare Your Style · <span lang="hi">रेजर स्ट्रीट</span></span>
+        <p>Theme Road, Kamla Ganj, Shivpuri, Madhya Pradesh 473638</p>
+      </div>
+      <div class="footer__links">
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#style-finder">Style Finder</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Hours</a>
+      </div>
+      <div class="footer__contact">
+        <a href="tel:+917400497400">074004 97400</a>
+        <a href="https://maps.app.goo.gl/VUcpKRNraEDAGCae6" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <small>&copy; <span id="currentYear"></span> Razer Street (Declare Your Style), Shivpuri. All rights reserved.</small>
+      <small>LGBTQ+ Friendly · Wheelchair-Accessible Toilet · 4.8★ (219 Reviews)</small>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <dialog class="booking-dialog" id="bookingDialog" aria-labelledby="bookingTitle">
+    <div class="booking-modal">
+      <div class="booking-modal__head">
+        <div>
+          <span class="eyebrow">Instant Chair Request</span>
+          <h2 id="bookingTitle">Reserve Your Style Session</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeBookingBtn" aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-grid">
+          <label class="field">
+            <span>Your Name</span>
+            <input type="text" id="bookName" name="name" placeholder="e.g. Aarav Verma" required />
+          </label>
+          <label class="field">
+            <span>Mobile Number</span>
+            <input type="tel" id="bookPhone" name="phone" placeholder="10-digit mobile number" required />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Select Service</span>
+          <select id="bookService" name="service" required>
+            <option value="Precision Low Fade & Taper">Precision Low Fade &amp; Taper</option>
+            <option value="Signature Haircut & Styling">Signature Haircut &amp; Styling</option>
+            <option value="Beard Sculpting & Crisp Line-Up">Beard Sculpting &amp; Crisp Line-Up</option>
+            <option value="Relaxing Luxury Shave">Relaxing Luxury Shave</option>
+            <option value="Hair Coloring & Tone Refresh">Hair Coloring &amp; Tone Refresh</option>
+            <option value="Shampoo & Deep Conditioning">Shampoo &amp; Deep Conditioning</option>
+            <option value="Pedicure & Foot Relaxation">Pedicure &amp; Foot Relaxation</option>
+            <option value="Complete Style Transformation">Complete Style Transformation</option>
+          </select>
+        </label>
+
+        <div class="form-grid">
+          <label class="field">
+            <span>Preferred Date</span>
+            <input type="date" id="bookDate" name="date" required />
+          </label>
+          <label class="field">
+            <span>Time Slot <small id="slotHoursHint">(8:30 AM – 9:00 PM)</small></span>
+            <select id="bookTime" name="time" required></select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Stylist / Notes (Optional)</span>
+          <input type="text" id="bookNotes" name="notes" placeholder="e.g. Arif / Low fade, keep top length" />
+        </label>
+
+        <button type="submit" class="btn btn--gold btn--full">Generate Appointment Pass</button>
+      </form>
+
+      <!-- Animated Digital Pass Result -->
+      <div class="booking-pass" id="bookingPass" hidden>
+        <div class="booking-pass__badge">✓ Chair Request Ready</div>
+        <h3>See You at Razer Street</h3>
+        <div class="booking-pass__details" id="bookingPassDetails"></div>
+        <p class="booking-pass__hint">
+          Send this pass directly via call or WhatsApp to confirm your chair at Theme Road, Kamla Ganj.
+        </p>
+        <div class="booking-pass__actions">
+          <a id="whatsappPassLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--gold">Send via WhatsApp</a>
+          <a href="tel:+917400497400" class="btn btn--outline">Call 074004 97400</a>
+          <button type="button" class="btn btn--ghost" id="resetBookingBtn">Edit</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
